@@ -1,0 +1,15 @@
+# Venv
+.venv
+
+# Files
+*.csv
+*.xlsx
+
+# Database
+*.db
+
+# Idea file
+*.idea
+
+# Cache files
+*__pycache__
