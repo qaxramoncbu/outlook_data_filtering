@@ -77,24 +77,24 @@ It is designed for:
 ## 🖥️ Execution Environment
 
 ### 🐍 Python
-- **Python ≥ 3.9**  
-  https://www.python.org/
+- **[Python ≥ 3.9](https://www.python.org/)**
 
 ### 💻 Operating Systems
-- **Windows** — https://www.microsoft.com/windows  
-- **Linux** — https://www.kernel.org/  
-- **macOS** — https://www.apple.com/macos/
+- **[Windows](https://www.microsoft.com/windows)**
+- **[Linux](https://www.kernel.org/)**
+- **[macOS](https://www.apple.com/macos/)**
 
 ---
 
 ### 📦 Core Libraries
 
-| Library    | Purpose                     | Official Documentation |
-|-----------|-----------------------------|------------------------|
-| pandas    | Data processing              | https://pandas.pydata.org/ |
-| openpyxl  | Excel IO & formatting        | https://openpyxl.readthedocs.io/ |
-| sqlite3   | Embedded database            | https://docs.python.org/3/library/sqlite3.html |
-| os        | File system handling         | https://docs.python.org/3/library/os.html |
+| Library | Purpose                    | Official Documentation |
+|--------|----------------------------|------------------------|
+| pandas | Data processing             | [pandas.pydata.org](https://pandas.pydata.org/) |
+| openpyxl | Excel IO & formatting     | [openpyxl.readthedocs.io](https://openpyxl.readthedocs.io/) |
+| sqlite3 | Embedded database          | [Python sqlite3 docs](https://docs.python.org/3/library/sqlite3.html) |
+| os | File system handling            | [Python os module docs](https://docs.python.org/3/library/os.html) |
+
 
 ---
 
