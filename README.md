@@ -204,6 +204,6 @@ users_data_YYYY_MM_DD.db
 
 ## 👨‍💻 Made By
 
-[![GitHub](https://img.shields.io/badge/GitHub-Data%20Processing-blue?logo=github)](https://github.com/qaxramoncbu)
+[![GitHub](https://img.shields.io/badge/GitHub-Outlook%20Data%20Filtering-blue?logo=github)](https://github.com/qaxramoncbu)
 
 </div>
